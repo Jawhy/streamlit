@@ -1,4 +1,4 @@
-### [Steamlit](https://streamlit.io/)
+### [Streamlit](https://streamlit.io/)
 
 #### Install using Git
 
